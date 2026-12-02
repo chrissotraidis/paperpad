@@ -176,6 +176,7 @@ with your device, its OS version and the steps that led to it.
 
 ## License
 
+PaperPad's own code is released under the [GNU GPL v3](LICENSE).
 Every dependency retains its own license and rights boundary. The combined tree
 should not be described as carrying a single blanket license. The release
 includes exact nested sources, notices, build provenance and checksums. See

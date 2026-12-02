@@ -14,7 +14,7 @@ The Paper Mario decompilation, Paper-Mario-ReCut, N64ModernRuntime, N64Recomp, R
 
 The pinned pmret Paper Mario tree does not present a general grant for Nintendo-owned game content. A decompilation's source availability does not grant permission to redistribute the original game or generated playable output. Confirm the actual license and notice files of every pinned dependency before publishing a binary or making commercial or store-distribution claims.
 
-PaperPad's integration source, scripts, documentation, and original artwork do not relicense third-party source or game material. [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) is an engineering inventory, not legal advice or a substitute for the underlying licenses.
+PaperPad's integration source, scripts, documentation and original artwork are released under the [GNU GPL v3](LICENSE). They do not relicense third-party source or game material. [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) is an engineering inventory, not legal advice or a substitute for the underlying licenses.
 
 ## Release packages
 
